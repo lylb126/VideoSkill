@@ -1,0 +1,22 @@
+{
+  "fps": null,
+  "duration_seconds": null,
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": null,
+      "end_frame_exclusive": null,
+      "purpose": "",
+      "reference": [],
+      "composition": "",
+      "camera": "",
+      "lighting": "",
+      "motion": "",
+      "transition": "",
+      "audio": "",
+      "subtitle": "",
+      "assets": [],
+      "acceptance": []
+    }
+  ]
+}
